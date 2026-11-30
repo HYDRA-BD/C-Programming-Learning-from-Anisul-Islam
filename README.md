@@ -8,7 +8,7 @@
 ![Programs](https://img.shields.io/badge/Programs-226%20C%20Files-2ea44f?style=for-the-badge)
 ![Folders](https://img.shields.io/badge/Topics-122%20Folders-orange?style=for-the-badge)
 ![Lines of Code](https://img.shields.io/badge/Lines%20of%20Code-4%2C592-8A2BE2?style=for-the-badge)
-![Course](https://img.shields.io/badge/Course-Anisul%20Islam-red?style=for-the-badge&logo=youtube&logoColor=white)
+[![Course](https://img.shields.io/badge/Course-Anisul%20Islam-red?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz&si=eb-VPC5B_zYmNWTb)
 
 *A complete, authentic record of learning C from scratch — every lesson, experiment, bug fix, and practice problem along the way.*
 
@@ -20,7 +20,7 @@
 
 ## About This Repository
 
-This repository is the proof of my step-by-step journey learning **C Programming** by following **Anisul Islam's C Programming** tutorial series. Rather than keeping only polished final solutions, this archive preserves the real learning process:
+This repository is the proof of my step-by-step journey learning **C Programming** by following [**Anisul Islam's C Programming**](https://youtube.com/playlist?list=PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz&si=eb-VPC5B_zYmNWTb) YouTube playlist. Rather than keeping only polished final solutions, this archive preserves the real learning process:
 
 - **Lesson-by-lesson progression:** Folders are numbered directly after the course topics (`2` through `197`, plus extra practice up to lesson `217` and HackerRank problems).
 - **Iterative trial & error:** Many folders contain multiple versions of a problem — initial buggy attempts (e.g., integer division traps like `5/9 == 0`, uninitialized variable bugs, deprecated `gets()` vs `fgets()`) right alongside the corrected implementations and personal notes.
@@ -307,7 +307,7 @@ prime.exe      # Windows (CMD / PowerShell)
 
 <div align="center">
 
-**Course Credit:** All lessons and exercise prompts are inspired by **Anisul Islam's C Programming** tutorial series.
+**Course Playlist:** All lessons and exercise prompts follow [**Anisul Islam's C Programming Playlist**](https://youtube.com/playlist?list=PLgH5QX0i9K3pCMBZcul1fta6UivHDbXvz&si=eb-VPC5B_zYmNWTb) on YouTube.
 
 *Built with curiosity, persistence, and a lot of `printf` debugging.*
 
