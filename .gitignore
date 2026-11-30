@@ -1,0 +1,18 @@
+# Compiled binaries & executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Extensionless compiled binaries in this repo
+20.1getsputs
+1X2X3X....Xn
+153.Pattern9
+156.Pattern12
+
+# Editor / runner artifacts
+.vscode/
+tempCodeRunnerFile.*
+
+# Unrelated utility scripts
+*.py
